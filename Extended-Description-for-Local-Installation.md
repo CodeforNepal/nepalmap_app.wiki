@@ -17,7 +17,7 @@ pip install virtualenv
 
 - Create virtualenv
 ```shell
-cd nepalmap
+cd nepalmap_app
 mkvirtualenv nepalmap
 ```
 
