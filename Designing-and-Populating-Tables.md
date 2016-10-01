@@ -28,6 +28,8 @@ CREATE TABLE maintypeofcookingfuel (
 );
 ```
 
+Please note you do not have to write a `CREATE TABLE` statement. The table will be created automatically via a migration.
+
 ## Defining a field table with more than one variable
 
 Education level passed by sex is an example of a data set with two variables. We declare both "education level passed" and "sex" as variables in the field table declaration:
@@ -47,6 +49,8 @@ CREATE TABLE educationlevelpassed_sex (
     total integer NOT NULL
 );
 ```
+
+Again, please note you do not have to write a `CREATE TABLE` statement. The table will be created automatically via a migration.
 
 # Creating the table in PostgreSQL
 
