@@ -28,7 +28,7 @@ CREATE TABLE maintypeofcookingfuel (
 );
 ```
 
-Please note you do not have to write a `CREATE TABLE` statement. The table will be created automatically via a migration.
+Please note you do not have to write a `CREATE TABLE` statement. The table will be created automatically via a migration. See [below](https://github.com/Code4Nepal/nepalmap_app/wiki/Designing-and-Populating-Tables#creating-the-table-in-postgresql).
 
 ## Defining a field table with more than one variable
 
@@ -50,7 +50,7 @@ CREATE TABLE educationlevelpassed_sex (
 );
 ```
 
-Again, please note you do not have to write a `CREATE TABLE` statement. The table will be created automatically via a migration.
+Again, please note you do not have to write a `CREATE TABLE` statement. The table will be created automatically via a migration. See [below](https://github.com/Code4Nepal/nepalmap_app/wiki/Designing-and-Populating-Tables#creating-the-table-in-postgresql).
 
 # Creating the table in PostgreSQL
 
