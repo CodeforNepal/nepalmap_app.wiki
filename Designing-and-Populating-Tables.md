@@ -54,9 +54,9 @@ Again, please note you do not have to write a `CREATE TABLE` statement. The tabl
 
 # Creating the table in PostgreSQL
 
-Once a table has been declared, a migration can be run to generate the table.
+Table creation is done through Django migrations. Once a table has been declared in `tables.py`, a migration can be run to generate the table.
 
-Run `python manage.py migrate`, and then you will see that the table has been created.
+Run `python manage.py migrate`. Log into Postgres, and you will see that the table has been created.
 
 # Generating, editing and using SQL files to populate tables.
 
