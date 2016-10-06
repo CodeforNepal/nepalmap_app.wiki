@@ -34,6 +34,7 @@ pip install -r requirements.txt
 - You must activate virtual environment every time you work on the project.
 - If you get import errors, you're not inside the virtual environment.
 - If you face issues during installation of GDAL, try the solutions on this [thread](http://gis.stackexchange.com/questions/28966/python-gdal-package-missing-header-file-when-installing-via-pip).
+- If you face issues during installation of GDAL in OSX, try this solution [thread](http://stackoverflow.com/questions/6915700/gdal-install-on-mac-os-x-lion)
 
 
 # Setup database and import data:
