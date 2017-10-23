@@ -7,6 +7,10 @@ It is possible to do these steps as one.
 
 If the data is already in a CSV, it will need transforming into a shape that can be used in NepalMap.
 
+Here are some simple rules:
+- Every unit at the same `geo_level` (like "district" or "country") must have data for every data point in the data set. Filling in with zeroes for a particular location is permissible if lack of data in the data set is a sign that the thing did not exist in a particular location. For example, if we have data on the number of hectares devoted to tea growing for only 10 districts because tea is only grown in 10 districts, then it is logical and permissible to list zero hectacres devoted to tea growing for the other districts. Be careful to make sure that lack of data in the data set really means there is none of the thing that you are counting in the locations for which we have no data.
+- If there is no national total in the data set we also need to sum up all the district entries to get national totals.
+
 Using census data for religion as an example, the format for the data would look something like:
 
 ```
@@ -24,8 +28,6 @@ geo_code, geo_level, religion, sex, total
 (The data for this is example is in Table 8 [here](https://github.com/opennepal/datasources/blob/Population/Census/Volume05Part01.pdf), starting on page 278.)
 
 The mappings from district name to `geo_code` can be found [here](https://github.com/Code4Nepal/maptools/blob/master/shared/geoidmappings.py). ("01" is the code for Taplejung.) The maptools project also has samples of scripts that have been used to transform data.
-
-If there is no national total in the data set we also need to sum up all the district entries to get national totals.
 
 After data conversion here are the steps we take to get the data into www.nepalmap.org
 
